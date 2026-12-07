@@ -1,0 +1,49 @@
+# Datasets
+orders.csv
+orders(in).csv
+*.csv
+*.tsv
+*.xlsx
+*.xls
+*.parquet
+data/
+datasets/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+.env/
+
+# Python cache & build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+
+# Environment variables & secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+*.pem
+*.key
+*.p12
+*.pfx
+*credentials*.json
+*secret*.json
+
+# Temporary & OS files
+*.tmp
+*.temp
+*.bak
+*.swp
+*.log
+.DS_Store
+Thumbs.db
